@@ -1,0 +1,35 @@
+*{
+    font-family: sans-serif;
+}
+span {
+    font-size: 14px;
+}
+
+
+#logo-row {
+    background-color: black;
+}
+
+#logo-row,
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+
+}
+
+#toggler-content {
+    background-color: black;
+}
+
+#toggler-content,
+ul,
+li {
+    color: white;
+    display: inline-block;
+    gap: 20px;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+}
+

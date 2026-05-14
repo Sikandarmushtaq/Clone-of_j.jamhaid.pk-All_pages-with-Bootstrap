@@ -1,0 +1,80 @@
+*{
+    font-family: sans-serif;
+}
+span {
+    font-size: 14px;
+}
+
+
+#logo-row {
+    background-color: black;
+}
+
+#logo-row,
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+
+}
+
+#toggler-content {
+    background-color: black;
+}
+
+#toggler-content,
+ul,
+li {
+    color: white;
+    display: inline-block;
+    gap: 20px;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+
+}
+
+#main-scroller {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 28%;
+    overflow-x: auto;
+    background-color: rgba(216, 191, 216, 0.678);
+
+
+
+
+}
+
+.scroller img {
+    width: 300px;
+    height: 400px;
+}
+
+#collection-links {
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#video-scroller {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 19%;
+    overflow-x: auto;
+
+
+}
+
+.scroller-video video {
+    width: 300px;
+    height: 400px;
+}
+
+#pics img {
+    height: 250px;
+}
+
+#left-footer {
+    margin-left: 20px;
+}
